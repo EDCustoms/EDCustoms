@@ -1,0 +1,79 @@
+body {
+margin: 0;
+background: #0d0d0d;
+color: white;
+font-family: Arial, sans-serif;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+padding: 15px;
+background: black;
+flex-wrap: wrap;
+}
+
+.logo {
+font-family: Orbitron;
+font-size: 28px;
+color: cyan;
+}
+
+.logo span {
+color: white;
+}
+
+nav a {
+margin-left: 15px;
+cursor: pointer;
+}
+
+.section {
+display: none;
+padding: 30px;
+}
+
+.section.active {
+display: block;
+}
+
+.products {
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+gap: 20px;
+}
+
+.product {
+background: #1a1a1a;
+padding: 15px;
+border-radius: 10px;
+text-align: center;
+}
+
+.product img {
+width: 100%;
+border-radius: 8px;
+}
+
+.modal {
+display: none;
+position: fixed;
+inset: 0;
+background: rgba(0,0,0,0.85);
+}
+
+.modal-content {
+background: #222;
+padding: 20px;
+width: 90%;
+max-width: 350px;
+margin: 80px auto;
+border-radius: 10px;
+text-align: center;
+}
+
+input, button, select {
+width: 100%;
+padding: 10px;
+margin-top: 10px;
+}

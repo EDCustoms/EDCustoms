@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EDCustoms | E-Bike Accessories</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+<div class="logo">EDC<span>ustoms</span></div>
+<nav>
+<a onclick="showSection('home')">Home</a>
+<a onclick="showSection('shop')">Shop</a>
+<a onclick="showSection('cart')">Cart</a>
+<a onclick="showSection('checkout')">Checkout</a>
+</nav>
+</header>
+
+<section id="home" class="section active">
+<h1>Built for E-Bikes. Designed to Ride.</h1>
+<p>
+EDCustoms creates premium decals and protection for high-performance e-bikes.
+Clean looks, real durability, rider tested.
+</p>
+</section>
+
+<section id="shop" class="section">
+<h1>Shop</h1>
+<div class="products">
+<div class="product" onclick="openProduct('ODI Decal',30,'Race-inspired ODI decal.', 'images/odi.png')">
+<img src="images/odi.png">
+<h3>ODI Decal</h3>
+<p>$30</p>
+</div>
+
+<div class="product" onclick="openProduct('Motocutz Decal',35,'Aggressive motocross styling.', 'images/motocutz.png')">
+<img src="images/motocutz.png">
+<h3>Motocutz Decal</h3>
+<p>$35</p>
+</div>
+
+<div class="product" onclick="openProduct('MotorCover',25,'Motor protection for hard riding.', 'images/motorcover.png')">
+<img src="images/motorcover.png">
+<h3>MotorCover</h3>
+<p>$25</p>
+</div>
+</div>
+</section>
+
+<section id="cart" class="section">
+<h1>Your Cart</h1>
+<ul id="cartItems"></ul>
+<h2 id="cartTotal"></h2>
+</section>
+
+<section id="checkout" class="section">
+<h1>Checkout</h1>
+<p>This is a demo checkout (payments coming soon).</p>
+<input placeholder="Name">
+<input placeholder="Email">
+<input placeholder="Shipping Address">
+<button onclick="alert('Order placed (demo)')">Place Order</button>
+</section>
+
+<div id="modal" class="modal">
+<div class="modal-content">
+<img id="modalImg">
+<h2 id="modalTitle"></h2>
+<p id="modalDesc"></p>
+<p id="modalPrice"></p>
+<select id="quantitySelect"></select>
+<button onclick="addToCart()">Add to Cart</button>
+<button onclick="closeProduct()">Close</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
